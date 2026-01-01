@@ -1,0 +1,11 @@
+#include <stdio.h>
+int main() {
+   int password;
+   scanf("%d",&password);
+
+   if(password==1234)
+   printf("Access granted")
+   else
+   printf("Acess denied")
+   return 0;
+}
